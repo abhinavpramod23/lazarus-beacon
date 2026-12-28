@@ -1,0 +1,8 @@
+*.vvp
+lazarus.json
+__pycache__/
+__Previews/
+History/
+Project Logs*/
+Project Outputs*/
+xtal.*
